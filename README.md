@@ -10,8 +10,6 @@ I used functions, a struct, vectors, loops, and a switch statement. I split the 
 ## How to run it
 
 Open the project in Visual Studio and press Ctrl+F5.
-My video
-Paste your video link here.
 
 ## My Video
 
